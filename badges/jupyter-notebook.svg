@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="28" viewBox="0 0 174 28" role="img" aria-label="Jupyter Notebook">
+  <title>Jupyter Notebook</title>
+  <g fill="none" stroke="#F37626" stroke-width="1.8">
+    <circle cx="14" cy="14" r="10.5"/>
+  </g>
+  <text x="14" y="17.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#F37626">J</text>
+  <text x="31" y="18.2" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600" fill="currentColor">Jupyter Notebook</text>
+</svg>
